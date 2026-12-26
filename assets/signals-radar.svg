@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#070b14"/>
+    </linearGradient>
+    <linearGradient id="radarGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="radarPurple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.25"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- LEFT RADAR CARD: DOMAIN SIGNALS -->
+  <rect x="10" y="8" width="430" height="294" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="30" y="34" class="mono" font-size="11" font-weight="700" fill="#4ade80" letter-spacing="1.4">DOMAIN.SIGNALS</text>
+  <text x="348" y="34" class="mono" font-size="10" fill="#64748b">EDGE TO APP</text>
+
+  <!-- Hexagonal Grid (Center: 225, 165, R=85) -->
+  <g stroke="#1e293b" stroke-width="1">
+    <polygon points="225,80 299,122 299,208 225,250 151,208 151,122" fill="none"/>
+    <polygon points="225,108 274,136 274,194 225,222 176,194 176,136" fill="none"/>
+    <polygon points="225,137 249,151 249,179 225,193 201,179 201,151" fill="none"/>
+    <line x1="225" y1="80" x2="225" y2="250"/>
+    <line x1="299" y1="122" x2="151" y2="208"/>
+    <line x1="299" y1="208" x2="151" y2="122"/>
+  </g>
+
+  <!-- Data Polygon (Edge AI 95%, CV 92%, IoT 90%, ML 88%, Mobile/BLE 85%, Cloud 75%) -->
+  <polygon points="225,84 293,126 291,203 225,240 162,201 170,133" fill="url(#radarGreen)" stroke="#4ade80" stroke-width="2"/>
+  <g fill="#4ade80">
+    <circle cx="225" cy="84" r="3.5"/>
+    <circle cx="293" cy="126" r="3.5"/>
+    <circle cx="291" cy="203" r="3.5"/>
+    <circle cx="225" cy="240" r="3.5"/>
+    <circle cx="162" cy="201" r="3.5"/>
+    <circle cx="170" cy="133" r="3.5"/>
+  </g>
+
+  <!-- Axis Labels -->
+  <g class="mono" font-size="10.5" fill="#cbd5e1">
+    <text x="225" y="68" text-anchor="middle" fill="#7dd3fc" font-weight="600">Edge AI</text>
+    <text x="310" y="124" text-anchor="start">Vision / YOLO</text>
+    <text x="310" y="212" text-anchor="start">IoT / Embedded</text>
+    <text x="225" y="270" text-anchor="middle">Machine Learning</text>
+    <text x="140" y="212" text-anchor="end">Mobile / BLE</text>
+    <text x="140" y="124" text-anchor="end">Cloud / APIs</text>
+  </g>
+
+  <!-- RIGHT RADAR CARD: HARDWARE & AI TOOLKIT -->
+  <rect x="460" y="8" width="430" height="294" rx="16" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.3"/>
+  <text x="480" y="34" class="mono" font-size="11" font-weight="700" fill="#c084fc" letter-spacing="1.4">TOOLKIT.SIGNALS</text>
+  <text x="795" y="34" class="mono" font-size="10" fill="#64748b">REAL STACK</text>
+
+  <!-- Hexagonal Grid (Center: 675, 165, R=85) -->
+  <g stroke="#1e293b" stroke-width="1">
+    <polygon points="675,80 749,122 749,208 675,250 601,208 601,122" fill="none"/>
+    <polygon points="675,108 724,136 724,194 675,222 626,194 626,136" fill="none"/>
+    <polygon points="675,137 699,151 699,179 675,193 651,179 651,151" fill="none"/>
+    <line x1="675" y1="80" x2="675" y2="250"/>
+    <line x1="749" y1="122" x2="601" y2="208"/>
+    <line x1="749" y1="208" x2="601" y2="122"/>
+  </g>
+
+  <!-- Data Polygon (YOLO/OpenCV 94%, Raspberry Pi 92%, ESP32/Arduino 90%, MediaPipe/Colab 88%, Flutter/BLE 86%, Kotlin 82%) -->
+  <polygon points="675,85 743,126 741,203 675,240 611,202 614,130" fill="url(#radarPurple)" stroke="#c084fc" stroke-width="2"/>
+  <g fill="#c084fc">
+    <circle cx="675" cy="85" r="3.5"/>
+    <circle cx="743" cy="126" r="3.5"/>
+    <circle cx="741" cy="203" r="3.5"/>
+    <circle cx="675" cy="240" r="3.5"/>
+    <circle cx="611" cy="202" r="3.5"/>
+    <circle cx="614" cy="130" r="3.5"/>
+  </g>
+
+  <!-- Axis Labels -->
+  <g class="mono" font-size="10.5" fill="#cbd5e1">
+    <text x="675" y="68" text-anchor="middle" fill="#e9d5ff" font-weight="600">YOLO / OpenCV</text>
+    <text x="760" y="124" text-anchor="start">Raspberry Pi</text>
+    <text x="760" y="212" text-anchor="start">ESP32 / Arduino</text>
+    <text x="675" y="270" text-anchor="middle">MediaPipe / Colab</text>
+    <text x="590" y="212" text-anchor="end">Flutter / BLE</text>
+    <text x="590" y="124" text-anchor="end">Kotlin / Azure</text>
+  </g>
+</svg>
