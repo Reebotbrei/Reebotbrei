@@ -4,7 +4,7 @@
   "role": "IoT, Edge AI & Machine Learning Developer · Gold iCAN & Silver KIWIE 2026",
   "location": "Lima, Peru",
   "accent": null,
-  "photo": { "file": "profile/photo.png", "crop": { "x": 8, "y": 8, "size": 496 } },
+  "photo": { "file": "profile/photo.png", "crop": { "x": 76, "y": 64, "size": 360 } },
   "about": [
     { "message": "award: Gold iCAN 2026 & Silver KIWIE 2026", "date": "2026" },
     { "message": "ship: YOLOv11 + IMX500 offline AI smart glasses", "date": "edge-ai" },
