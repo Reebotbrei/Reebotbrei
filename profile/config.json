@@ -1,0 +1,56 @@
+{
+  "username": "Reebotbrei",
+  "name": "BREIDER",
+  "role": "IoT, Edge AI & Machine Learning Developer · Gold iCAN & Silver KIWIE 2026",
+  "location": "Lima, Peru",
+  "accent": null,
+  "photo": { "file": "profile/photo.png", "crop": { "x": 8, "y": 8, "size": 496 } },
+  "about": [
+    { "message": "award: Gold iCAN 2026 & Silver KIWIE 2026", "date": "2026" },
+    { "message": "ship: YOLOv11 + IMX500 offline AI smart glasses", "date": "edge-ai" },
+    { "message": "build: ESP32-CAM & BLE assistive IoT ecosystem", "date": "iot" },
+    { "message": "study: CS Engineering @ UPN · Lima, Peru", "date": "2023" }
+  ],
+  "stack": [
+    "Python", "YOLO", "OpenCV", "MediaPipe",
+    "PyTorch", "TensorFlow", "Google Colab", "Raspberry Pi",
+    "ESP32", "Arduino", "C++", "MQTT",
+    "Bluetooth", "Flutter", "Kotlin", "Git"
+  ],
+  "projects": [
+    {
+      "name": "safety-signs-edge-ai",
+      "url": "https://github.com/Reebotbrei/safety-signs-edge-ai",
+      "description": "Gold iCAN & Silver KIWIE 2026 offline Edge AI smart-glasses vision system (YOLOv11 + IMX500).",
+      "language": "Python",
+      "tags": ["Edge AI", "YOLOv11", "Raspberry Pi"]
+    },
+    {
+      "name": "esp32cam-iot-firmware",
+      "url": "https://github.com/Reebotbrei/esp32cam-iot-firmware",
+      "description": "Embedded C++ / Arduino firmware for ESP32-CAM with Bluetooth and Wi-Fi assistive vision modes.",
+      "language": "C++",
+      "tags": ["ESP32-CAM", "Arduino", "IoT"]
+    },
+    {
+      "name": "sign-language-ble-translator",
+      "url": "https://github.com/Reebotbrei/sign-language-ble-translator",
+      "description": "Assistive mobile app integrating Bluetooth Low Energy and TTS for real-time sign language.",
+      "language": "Dart",
+      "tags": ["Flutter", "BLE", "ML"]
+    },
+    {
+      "name": "lima-en-accion",
+      "url": "https://github.com/Reebotbrei/lima-en-accion",
+      "description": "Civic safety Android platform (Jetpack Compose, Clean Arch, Room, Maps) + Node.js API on Azure.",
+      "language": "Kotlin",
+      "tags": ["Compose", "Node.js", "Azure"]
+    }
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/breider-catashunga-ab2a8b375",
+    "github": "https://github.com/Reebotbrei",
+    "research": "https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas",
+    "repos": "https://github.com/Reebotbrei?tab=repositories"
+  }
+}
