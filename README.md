@@ -1,77 +1,87 @@
 <div align="center">
 
-# Hi, I'm Breider David Catashunga Peña 👋
-### IoT · Edge AI · Machine Learning & Computer Vision Developer
+<!-- Animated Cyber-Terminal Hero Card -->
+<img src="./assets/hero-terminal.svg" alt="Breider David Catashunga Peña — IoT & Edge AI Terminal" width="100%" />
 
-**Ingeniería de Sistemas Computacionales @ Universidad Privada del Norte (UPN) · Lima, Perú 🇵🇪**
+<br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/breider-catashunga-ab2a8b375)
-[![GitHub](https://img.shields.io/badge/GitHub-Reebotbrei-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Reebotbrei)
-[![UPN Research](https://img.shields.io/badge/UPN_Research-Project-F59E0B?style=for-the-badge&logo=googlescholar&logoColor=white)](https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas)
+<!-- Animated Typing Subtitle -->
+<a href="https://github.com/Reebotbrei">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=IoT+%26+Edge+AI+Developer+%7C+Machine+Learning+%26+Computer+Vision;Gold+Medal+iCAN+2026+%7C+Silver+Medal+KIWIE+2026;YOLOv11+%2F+OpenCV+%2F+MediaPipe+%2F+Raspberry+Pi+%2F+ESP32-CAM;Construyendo+IA+real+desde+el+hardware+hasta+la+nube" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Minimal Centered Social Pills -->
+<a href="https://www.linkedin.com/in/breider-catashunga-ab2a8b375">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas">
+  <img src="https://img.shields.io/badge/UPN_RESEARCH-F59E0B?style=for-the-badge&logo=googlescholar&logoColor=white" alt="UPN Research" />
+</a>
+<a href="https://github.com/Reebotbrei">
+  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<!-- Live Profile Views Counter -->
+<img src="https://komarev.com/ghpvc/?username=Reebotbrei&label=PROFILE+VIEWS&color=38bdf8&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-### 🌐 About Me / Acerca de mí
+### This is me :)
 
-- **EN:** I build intelligent systems that bridge **IoT hardware** and **Artificial Intelligence at the Edge** — turning embedded devices (Raspberry Pi, ESP32-CAM) into real-time computer vision and machine learning solutions with social impact.
-- **ES:** Desarrollo sistemas inteligentes que conectan **hardware IoT** con **Inteligencia Artificial en el borde (Edge AI)**, llevando modelos de visión por computadora y Machine Learning a dispositivos embebidos (Raspberry Pi, ESP32-CAM) para resolver problemas reales con impacto social.
+Hi, I'm **Breider David Catashunga Peña** (`@Reebotbrei`), a Computer Systems Engineering student at [**Universidad Privada del Norte (UPN)**](https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas) in **Lima, Peru**, obsessed with turning **IoT hardware** and **Artificial Intelligence** into real-world assistive devices that work reliably at the edge.
+
+* 🥇 **Gold Medal — iCAN 2026 (Canada, TISIAS · Entry `PE-78`)** & 🥈 **Silver Medal — KIWIE 2026 (Seoul, South Korea · Indecopi):** Co-inventor of offline AI smart glasses powered by **YOLOv11 + Raspberry Pi IMX500 AI Camera** and ultrasonic sensors to detect safety signs (NTP 399.010-1:2016) for people with visual disabilities.
+* 🧠 **AI & Computer Vision:** Training, optimizing, and deploying real-time vision models with **YOLO, OpenCV, MediaPipe, PyTorch, TensorFlow Lite & Google Colab**.
+* 📡 **IoT & Embedded Systems:** Building connected hardware with **Raspberry Pi, ESP32-CAM, Arduino IDE, C++, BLE & MQTT**.
+* 📱 **End-to-End Engineering:** Connecting hardware directly to mobile & cloud apps using **Flutter, Kotlin (Jetpack Compose), Node.js & Azure**.
+
+> 🇵🇪 *En español: Desarrollo sistemas de **IoT, Edge AI y Machine Learning** que llevan modelos de visión por computadora directamente a dispositivos embebidos (Raspberry Pi, ESP32-CAM) para crear tecnología con impacto social real.*
 
 ---
 
-### 🏆 International Awards & Recognition / Premios Internacionales
+### my core stack
 
-| Award / Premio | Event / Certamen | Project / Proyecto |
+<div align="center">
+  <img src="./assets/core-stack.svg" alt="Core Stack — Python, YOLO, Raspberry Pi, ESP32, Deep Learning, Mobile & Cloud" width="100%" />
+</div>
+
+---
+
+### signals
+
+<div align="center">
+  <img src="./assets/signals-radar.svg" alt="Domain & Toolkit Radar Signals" width="100%" />
+</div>
+
+---
+
+### Numbers matter? ohhh yes.
+
+<div align="center">
+  <img src="./assets/stats-dashboard.svg" alt="Reebotbrei at a glance — Stats Dashboard" width="100%" />
+</div>
+
+---
+
+### Featured Projects / Proyectos Destacados
+
+| Repository | Stack | Highlight (EN / ES) |
 | :--- | :--- | :--- |
-| 🥇 **Gold Medal / Medalla de Oro** | **iCAN 2026** — 11th International Invention Innovation Competition in Canada (TISIAS · Entry `PE-78`) | [Detection and Visual Recognition System for Safety Signs for People with Visual Disabilities](https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas) |
-| 🥈 **Silver Medal / Medalla de Plata** | **KIWIE 2026** — 19th Korea International Women's Invention Exposition (Seoul, South Korea · Indecopi) | [Sistema de Detección y Reconocimiento Visual de Señales de Seguridad para Personas con Discapacidad Visual](https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas) |
-
----
-
-### 🚀 Featured Projects / Proyectos Destacados
-
-| Repository | Focus | Description (EN / ES) |
-| :--- | :--- | :--- |
-| [**`safety-signs-edge-ai`**](https://github.com/Reebotbrei/safety-signs-edge-ai) | `Edge AI` `YOLOv11` `Raspberry Pi` | **EN:** Award-winning offline smart-glasses vision system (YOLOv11 + IMX500 AI Camera) detecting safety signs & obstacles with real-time audio alerts.<br>**ES:** Sistema premiado *offline* de lentes inteligentes para detección en tiempo real de señales de seguridad (NTP 399.010-1:2016) con alertas de voz. |
-| [**`esp32cam-iot-firmware`**](https://github.com/Reebotbrei/esp32cam-iot-firmware) | `IoT` `ESP32-CAM` `C++` | **EN:** Embedded Arduino/C++ firmware for ESP32-CAM supporting Bluetooth and Wi-Fi modes for assistive vision prototypes.<br>**ES:** Firmware embebido en C++/Arduino IDE para ESP32-CAM con modos de comunicación Bluetooth y Wi-Fi. |
-| [**`sign-language-ble-translator`**](https://github.com/Reebotbrei/sign-language-ble-translator) | `ML` `BLE` `Flutter` | **EN:** Assistive mobile app integrating Bluetooth Low Energy and Text-to-Speech for real-time sign language translation.<br>**ES:** App móvil asistiva con Bluetooth Low Energy y síntesis de voz (TTS) para traducción de lenguaje de señas. |
-| [**`safety-signs-ble-companion`**](https://github.com/Reebotbrei/safety-signs-ble-companion) | `IoT` `BLE` `Accessibility` | **EN:** Companion Flutter app receiving BLE signals from edge hardware to trigger audio, TTS, and haptic alerts.<br>**ES:** App compañera en Flutter que recibe alertas por BLE del hardware IoT y activa audio, TTS y vibración háptica. |
-| [**`lima-en-accion`**](https://github.com/Reebotbrei/lima-en-accion) | `Kotlin` `Node.js` `Azure` | **EN:** Full-stack civic safety platform (Jetpack Compose, Clean Architecture, Room, Google Maps, Express API on Azure + CI/CD).<br>**ES:** Plataforma móvil de seguridad ciudadana para Lima con arquitectura limpia, mapas en tiempo real y API REST en Azure. |
-| [**`ocean-eyes-mobile`**](https://github.com/Reebotbrei/ocean-eyes-mobile) | `Flutter` `SQLite` `Offline-First` | **EN:** Offline-first mobile app for artisanal fishermen with camera evidence capture and local SQLite reporting.<br>**ES:** App *offline-first* para pescadores artesanales con captura de cámara y reportes locales en SQLite. |
-
----
-
-### 🛠️ Tech Stack & Tools / Tecnologías y Herramientas
-
-#### 🧠 AI, Machine Learning & Computer Vision
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![YOLO](https://img.shields.io/badge/Ultralytics_YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white)
-
-#### 📡 IoT & Embedded Systems
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32--CAM-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino_IDE-00979D?style=flat-square&logo=arduino&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![Bluetooth](https://img.shields.io/badge/BLE_/_Bluetooth-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
-
-#### 📱 Mobile & Cloud Integration
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+| [**`safety-signs-edge-ai`**](https://github.com/Reebotbrei/safety-signs-edge-ai) | `YOLOv11` `IMX500` `Raspberry Pi` | 🥇 **iCAN 2026 Gold** & 🥈 **KIWIE 2026 Silver** — Offline smart-glasses vision system for real-time safety sign recognition (NTP 399.010-1:2016). |
+| [**`esp32cam-iot-firmware`**](https://github.com/Reebotbrei/esp32cam-iot-firmware) | `ESP32-CAM` `C++` `Arduino IDE` | Embedded firmware with Bluetooth and Wi-Fi communication modes for assistive IoT vision prototypes. |
+| [**`sign-language-ble-translator`**](https://github.com/Reebotbrei/sign-language-ble-translator) | `Flutter` `BLE` `TTS` | Assistive mobile app translating BLE hardware sign-language detections into visual cards & spoken audio. |
+| [**`safety-signs-ble-companion`**](https://github.com/Reebotbrei/safety-signs-ble-companion) | `Flutter` `BLE` `Haptics` | Companion app delivering real-time audio, TTS & haptic vibration alerts from edge safety-sign hardware. |
+| [**`lima-en-accion`**](https://github.com/Reebotbrei/lima-en-accion) | `Kotlin` `Compose` `Node.js` `Azure` | Full-stack civic safety platform with Clean Architecture, Room offline-first, Google Maps & GitHub Actions CI/CD. |
+| [**`ocean-eyes-mobile`**](https://github.com/Reebotbrei/ocean-eyes-mobile) | `Flutter` `SQLite` `Camera` | Offline-first mobile app for artisanal fishermen to log camera evidence and local SQLite maritime reports. |
 
 ---
 
 <div align="center">
-  <sub>Open to collaborations, research, and opportunities in <strong>IoT, Edge AI, Computer Vision & Machine Learning</strong>.</sub>
+  <sub>⚡ Always building something at the intersection of <strong>IoT, Edge AI &amp; Machine Learning</strong>. Let's connect!</sub>
 </div>
