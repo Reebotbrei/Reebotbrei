@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="50%" stop-color="#0c1324"/>
+      <stop offset="100%" stop-color="#090e1c"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="900" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="visionGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#6366f1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#070b14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scanGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#38bdf8" fill-opacity="0.18"/>
+    </pattern>
+    <clipPath id="panelClip">
+      <rect x="22" y="64" width="330" height="264" rx="10"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+      .pulse-dot { animation: pulse 2s ease-in-out infinite; }
+      .scanline { animation: scan 3.6s ease-in-out infinite; }
+      .ring-spin { transform-origin: 187px 190px; animation: spin 16s linear infinite; }
+      .ring-spin-rev { transform-origin: 187px 190px; animation: spinRev 11s linear infinite; }
+      .bbox-pulse { animation: bbox 2.6s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes scan {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(220px); }
+        100% { transform: translateY(0px); }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinRev {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes bbox {
+        0%, 100% { stroke-opacity: 0.95; }
+        50% { stroke-opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <!-- Main Window Container -->
+  <rect x="1" y="1" width="898" height="348" rx="16" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Top Terminal Bar -->
+  <path d="M1 17 C1 8.163 8.163 1 17 1 H883 C891.837 1 899 8.163 899 17 V44 H1 V17 Z" fill="#0f172a" fill-opacity="0.85"/>
+  <line x1="1" y1="44" x2="899" y2="44" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Window Traffic Lights -->
+  <circle cx="24" cy="23" r="5.5" fill="#ef4444"/>
+  <circle cx="43" cy="23" r="5.5" fill="#f59e0b"/>
+  <circle cx="62" cy="23" r="5.5" fill="#22c55e"/>
+
+  <!-- Terminal Title -->
+  <text x="84" y="27" class="mono" font-size="12" fill="#94a3b8">breider@edge-ai: ~/profile.sh --live</text>
+
+  <!-- Status Badge -->
+  <rect x="706" y="12" width="174" height="22" rx="11" fill="#052e16" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="722" cy="23" r="4" fill="#22c55e" class="pulse-dot"/>
+  <text x="734" y="27" class="mono" font-size="10.5" font-weight="600" fill="#4ade80">ALL SYSTEMS ONLINE</text>
+
+  <!-- LEFT PANEL: EDGE.VISION -->
+  <rect x="22" y="64" width="330" height="264" rx="10" fill="#090f1e" stroke="#1e293b" stroke-width="1"/>
+  <rect x="22" y="64" width="330" height="264" rx="10" fill="url(#dotGrid)"/>
+  <circle cx="187" cy="190" r="115" fill="url(#visionGlow)"/>
+
+  <!-- Left Panel Header -->
+  <text x="36" y="84" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.5">EDGE.VISION // IMX500</text>
+  <text x="292" y="84" class="mono" font-size="10" fill="#22c55e">95% ACC</text>
+
+  <!-- Animated Scanline -->
+  <g clip-path="url(#panelClip)">
+    <rect x="22" y="75" width="330" height="28" fill="url(#scanGrad)" class="scanline"/>
+  </g>
+
+  <!-- Rotating Concentric Telemetry Rings -->
+  <circle cx="187" cy="190" r="78" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="6 6" class="ring-spin"/>
+  <circle cx="187" cy="190" r="56" stroke="#818cf8" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="14 8" class="ring-spin-rev"/>
+
+  <!-- YOLO Detection Bounding Box Reticle -->
+  <g class="bbox-pulse" stroke="#38bdf8" stroke-width="2" stroke-linecap="round">
+    <path d="M126 150 H144 M126 150 V168"/>
+    <path d="M248 150 H230 M248 150 V168"/>
+    <path d="M126 230 H144 M126 230 V212"/>
+    <path d="M248 230 H230 M248 230 V212"/>
+  </g>
+
+  <!-- Center Smart-Glasses / Vision Node Icon -->
+  <g transform="translate(141, 173)">
+    <rect x="0" y="6" width="38" height="24" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <rect x="54" y="6" width="38" height="24" rx="7" fill="#0f172a" stroke="#38bdf8" stroke-width="2"/>
+    <path d="M38 16 Q46 11 54 16" stroke="#38bdf8" stroke-width="2" fill="none"/>
+    <circle cx="19" cy="18" r="5" fill="#22d3ee" fill-opacity="0.85"/>
+    <circle cx="73" cy="18" r="5" fill="#818cf8" fill-opacity="0.85"/>
+  </g>
+
+  <!-- YOLO Tag -->
+  <rect x="128" y="130" width="118" height="16" rx="4" fill="#38bdf8" fill-opacity="0.18" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="0.8"/>
+  <text x="135" y="141.5" class="mono" font-size="9.5" font-weight="700" fill="#7dd3fc">SAFETY_SIGN 0.96</text>
+
+  <!-- Bottom Telemetry Footer inside Left Panel -->
+  <line x1="36" y1="292" x2="338" y2="292" stroke="#1e293b" stroke-width="1"/>
+  <text x="36" y="311" class="mono" font-size="10.5" fill="#94a3b8">YOLOv11 · OpenCV · MediaPipe · Offline</text>
+
+  <!-- RIGHT PANEL: SYSTEM.INFO -->
+  <rect x="370" y="64" width="508" height="264" rx="10" fill="#090f1e" stroke="#1e293b" stroke-width="1"/>
+  <text x="388" y="84" class="mono" font-size="10.5" font-weight="700" fill="#818cf8" letter-spacing="1.5">SYSTEM.INFO // PROFILE_SPEC</text>
+  <line x1="388" y1="94" x2="860" y2="94" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Key-Value Spec Rows -->
+  <g class="mono" font-size="12">
+    <text x="388" y="116" fill="#64748b">Subject</text>
+    <text x="488" y="116" fill="#f8fafc" font-weight="700">Breider David Catashunga Peña</text>
+
+    <text x="388" y="138" fill="#64748b">Role</text>
+    <text x="488" y="138" fill="#38bdf8" font-weight="600">IoT · Edge AI · Machine Learning Dev</text>
+
+    <text x="388" y="160" fill="#64748b">Origin</text>
+    <text x="488" y="160" fill="#e2e8f0">Lima, Peru 🇵🇪  |  CS Engineering @ UPN</text>
+
+    <text x="388" y="182" fill="#64748b">Awards</text>
+    <text x="488" y="182" fill="#fbbf24" font-weight="600">Gold iCAN 2026 · Silver KIWIE 2026</text>
+
+    <line x1="388" y1="196" x2="860" y2="196" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 3"/>
+
+    <text x="388" y="216" fill="#818cf8">Core.AI</text>
+    <text x="488" y="216" fill="#cbd5e1">YOLO · OpenCV · MediaPipe · PyTorch · TFLite</text>
+
+    <text x="388" y="238" fill="#818cf8">Core.IoT</text>
+    <text x="488" y="238" fill="#cbd5e1">Raspberry Pi (IMX500) · ESP32-CAM · Arduino</text>
+
+    <text x="388" y="260" fill="#818cf8">Core.Lang</text>
+    <text x="488" y="260" fill="#cbd5e1">Python · C++ · Dart · Kotlin</text>
+
+    <text x="388" y="282" fill="#818cf8">Core.App</text>
+    <text x="488" y="282" fill="#cbd5e1">Flutter · Jetpack Compose · BLE · MQTT · Azure</text>
+
+    <text x="388" y="308" fill="#22c55e">Mission</text>
+    <text x="488" y="308" fill="#86efac">Shipping real-world AI from Edge to Cloud</text>
+  </g>
+</svg>
