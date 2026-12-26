@@ -11,14 +11,14 @@ text{font-family:M,monospace;white-space:pre;font-variant-ligatures:none}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 <defs></defs>
-<rect x="1" y="1" width="628" height="248" rx="18" fill="#140A0B" stroke="#2E1A1C" stroke-width="2"/>
-<rect x="28" y="30" width="16" height="16" rx="3" fill="#E1141A" class="a pop" style="animation-delay:0s"/>
-<text x="56" y="46" font-size="26" font-weight="700" fill="#FBF3EC" text-anchor="start" class="a fade" style="animation-delay:0.2s">safety-signs-edge-ai</text>
-<text x="28" y="92" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start" class="a fade" style="animation-delay:0.5s">Gold iCAN &#38; Silver KIWIE 2026 offline Edge AI</text>
-<text x="28" y="122" font-size="20" font-weight="400" fill="#A98F8B" text-anchor="start" class="a fade" style="animation-delay:0.75s">smart-glasses vision system (YOLOv11 + IMX500).</text>
-<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="93.4" height="30" rx="6" fill="#24100F"/><text x="74.7" y="193" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="middle">Edge AI</text></g>
-<g class="a pop" style="animation-delay:1.5s"><rect x="131.4" y="172" width="93.4" height="30" rx="6" fill="#24100F"/><text x="178.1" y="193" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="middle">YOLOv11</text></g>
-<g class="a pop" style="animation-delay:1.7s"><rect x="234.8" y="172" width="144.4" height="30" rx="6" fill="#24100F"/><text x="307" y="193" font-size="17" font-weight="400" fill="#FBF3EC" text-anchor="middle">Raspberry Pi</text></g>
+<rect x="1" y="1" width="628" height="248" rx="18" fill="#0C0A14" stroke="#1F1A2E" stroke-width="2"/>
+<rect x="28" y="30" width="16" height="16" rx="3" fill="#5314E1" class="a pop" style="animation-delay:0s"/>
+<text x="56" y="46" font-size="26" font-weight="700" fill="#F8ECFB" text-anchor="start" class="a fade" style="animation-delay:0.2s">safety-signs-edge-ai</text>
+<text x="28" y="92" font-size="20" font-weight="400" fill="#998BA9" text-anchor="start" class="a fade" style="animation-delay:0.5s">Gold iCAN &#38; Silver KIWIE 2026 offline Edge AI</text>
+<text x="28" y="122" font-size="20" font-weight="400" fill="#998BA9" text-anchor="start" class="a fade" style="animation-delay:0.75s">smart-glasses vision system (YOLOv11 + IMX500).</text>
+<g class="a pop" style="animation-delay:1.3s"><rect x="28" y="172" width="93.4" height="30" rx="6" fill="#170F24"/><text x="74.7" y="193" font-size="17" font-weight="400" fill="#F8ECFB" text-anchor="middle">Edge AI</text></g>
+<g class="a pop" style="animation-delay:1.5s"><rect x="131.4" y="172" width="93.4" height="30" rx="6" fill="#170F24"/><text x="178.1" y="193" font-size="17" font-weight="400" fill="#F8ECFB" text-anchor="middle">YOLOv11</text></g>
+<g class="a pop" style="animation-delay:1.7s"><rect x="234.8" y="172" width="144.4" height="30" rx="6" fill="#170F24"/><text x="307" y="193" font-size="17" font-weight="400" fill="#F8ECFB" text-anchor="middle">Raspberry Pi</text></g>
 <rect x="28" y="218" width="14" height="14" rx="3" fill="#3572A5" class="a pop" style="animation-delay:1.9s"/>
-<text x="52" y="231" font-size="18" font-weight="400" fill="#FBF3EC" text-anchor="start" class="a fade" style="animation-delay:2s">Python</text>
+<text x="52" y="231" font-size="18" font-weight="400" fill="#F8ECFB" text-anchor="start" class="a fade" style="animation-delay:2s">Python</text>
 </svg>
