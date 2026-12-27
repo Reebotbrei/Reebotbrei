@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 187 commits, 0 PRs, 0 issues, 2 stars, 8 repos"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Kotlin 64%, HTML 9%, JavaScript 9%, Dart 7%, C++ 5%, Other 4%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 183 commits, 6 PRs, 0 issues, 2 stars, 8 repos"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: Kotlin 66%, HTML 10%, JavaScript 8%, Dart 7%, C++ 6%, Other 5%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="151 contributions, current streak 2 days, longest streak 7 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="147 contributions, current streak 2 days, longest streak 7 days"></picture>
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/breider-catashunga-ab2a8b375"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
+<a href="https://www.linkedin.com/in/breider-catashunga/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><img src="profile/cards/link-linkedin-light.svg" width="23%" alt="LinkedIn"></picture></a>
 <a href="https://github.com/Reebotbrei"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><img src="profile/cards/link-github-light.svg" width="23%" alt="GitHub"></picture></a>
 <a href="https://www.upn.edu.pe/investigacion/proyectos/sistema-de-deteccion-y-reconocimiento-visual-de-senales-de-seguridad-para-personas"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-research-dark.svg"><img src="profile/cards/link-research-light.svg" width="23%" alt="Research"></picture></a>
 <a href="https://github.com/Reebotbrei?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-repos-dark.svg"><img src="profile/cards/link-repos-light.svg" width="23%" alt="Repos"></picture></a>
